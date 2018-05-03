@@ -2,14 +2,14 @@
 This uses an Arduino UNO board, 3 LEDs, and a piezo speaker to create a Simon Says memorization game.
 ...
 
-#How It Works
+## How It Works
 
 ...
 
-#Getting Started
+## Getting Started
 
 ...
 
-#TinkerCad Examples
+## TinkerCad Examples
 
 ...
