@@ -1,8 +1,8 @@
-# Simon Says Memorization
+# Simon Says Memorization Arduino Game
 
 ## -Background-
 This uses an Arduino UNO board, 3 LEDs, and a piezo speaker to create a Simon Says memorization game. Made as a final project for my Engineering class.
-...
+
 
 ## -How It Works-
 
@@ -45,3 +45,29 @@ Another way is to reduce or increase the size of Simon's sequence. This must be 
 `}`
 
 section of code. The `at` variable will need to be compared to the size one sets the `simons` variable to. For example, if `simons` was reduced to 10, it will need need to be changed to `if(at == 10)`. This section of code is used to determine if the player has reached the end.
+
+What happens on win and lose can be configured in the `win()` and `lose()` functions. Right now they both play sounds, flash the LEDs, and set the game to reset.
+
+Adding an addition LED will require a few steps. First, you must wire them correctly as the other LED/button pairs are, and give them a corresponding output/input pin respectively.
+
+
+`  int k = random(3); // gets a random number 0-2`
+
+The 3 will need to be incremented for every pin added. This is so the range of values will be incremented to accommodate for the new LED.
+
+
+`void says(int r) { // this just plays simons current sequence`
+
+`buttonState0 = digitalRead(buttonPin0);`
+
+`if (r == 0) {`
+
+A new comparison and button state will have to be added as for detecting the input. If one new additionally LED is added, a new comparison of
+
+`if ( r == 3) {...`
+
+Will need to be added. The code can be copied from the previous comparison as it is all the same. The LED and piezo frequency functions will need to be changed, however, in order to distinguish the new LED from the new button.
+
+## Conclusion
+
+This is a fairly basic implementation of the Simon Says memorization game, and can be configured to one's own liking.
