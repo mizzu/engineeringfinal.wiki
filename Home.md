@@ -20,7 +20,9 @@ You will need:
 
 And will be assembled like so:
 
+![](https://raw.githubusercontent.com/mizzu/engineeringfinal/master/images/fritzingschematic.png)
 
+Any layout will work. The layout I used in the images is to help distinguish which buttons correspond to which LED.
 
 ## -TinkerCad Examples-
 
