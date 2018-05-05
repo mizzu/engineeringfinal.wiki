@@ -42,4 +42,4 @@ Another way is to reduce or increase the size of Simon's sequence. This must be 
 
 `}`
 
-section of code. The _at_ variable will need to be compared to the size one sets the `simons` variable to. For example, if `simons` was reduced to 10, it will need need to be changed to `if(at == 10)`. This section of code is used to determine if the player has reached the end.
+section of code. The `at` variable will need to be compared to the size one sets the `simons` variable to. For example, if `simons` was reduced to 10, it will need need to be changed to `if(at == 10)`. This section of code is used to determine if the player has reached the end.
