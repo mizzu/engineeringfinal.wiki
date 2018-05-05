@@ -1,7 +1,7 @@
 # Simon Says Memorization Arduino Game
 
 ## -Background-
-This uses an Arduino UNO board, 3 LEDs, and a piezo speaker to create a Simon Says memorization game. Made as a final project for my Engineering class.
+This uses an Arduino UNO board, 3 LEDs, and a piezo speaker to create a Simon Says memorization game. Made as a final project for my Engineering class. Many things have been accounted for in the game, such as the layout to easily recognize corresponding buttons, as well as an certain delays to help distinguish the start as well as the period between turns. However, all of this can be customized as much as the player wishes.
 
 
 ## -How It Works-
@@ -70,4 +70,4 @@ Will need to be added. The code can be copied from the previous comparison as it
 
 ## Conclusion
 
-This is a fairly basic implementation of the Simon Says memorization game, and can be configured to one's own liking.
+This is a fairly basic implementation of the Simon Says memorization game, and can be configured to one's own liking, such as adding new LEDs, changing sounds, etc. The difficulty can be adjusted a few ways such as changing the delay in Simon's repetition and the max length of the sequence. Issues of randomness is handled with the `randomSeed(analogRead(0));` so it guarantees a new sequence will be generated upon each restart. Holding the button during the sequence input will also not break the game as semaphores are set up to present this. This is also implemented during Simon's playback of the sequence.
