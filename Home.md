@@ -36,9 +36,8 @@ Some settings can be configured as well to manage the difficulty of the game. On
 
 Another way is to reduce or increase the size of Simon's sequence. This must be done in two places. The array `simons` in the global field will need to be changed to how large you want the sequence to be, which by default is 20. The second place that needs to be changed is the
 
-`
-if(at == 20){ // if the input is at the max value
-win(); // play the win sound and reset
-}`
+`if(at == 20){ // if the input is at the max value'
+'win(); // play the win sound and reset'
+'}'
 
 section of code. The _at_ variable will need to be compared to the size one sets the `simons` variable to. For example, if `simons` was reduced to 10, it will need need to be changed to `if(at == 10)`. This section of code is used to determine if the player has reached the end.
